@@ -1,0 +1,23 @@
+# --- Backend (.NET) ---
+backend/**/bin/
+backend/**/obj/
+backend/**/publish/
+*.user
+
+# --- Frontend (Angular/Node) ---
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+npm-debug.log*
+
+# --- Editors / OS ---
+.vs/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# --- Secrets (never commit real values) ---
+appsettings.Local.json
+*.env
+.env.local
