@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GarageApp.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fea305a84dbe29197c8d9732b2729afdba207c04")]
 [assembly: System.Reflection.AssemblyProductAttribute("GarageApp.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GarageApp.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

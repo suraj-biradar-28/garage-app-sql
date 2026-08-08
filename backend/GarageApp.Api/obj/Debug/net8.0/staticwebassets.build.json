@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "sQfI1l9rPgjRKIpyXG7IfDxD9OrKuU8Pqrmt1rXxefQ=",
+  "Source": "GarageApp.Api",
+  "BasePath": "_content/GarageApp.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
