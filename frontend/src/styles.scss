@@ -1,0 +1,21 @@
+@use '@angular/material' as mat;
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+  background: #f5f6f8;
+}
+
+// Prebuilt indigo/pink theme - swap for a custom mat.define-theme() palette later if you want brand colors.
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+
+.page-container {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.full-width {
+  width: 100%;
+}

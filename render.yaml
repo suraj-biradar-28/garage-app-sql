@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: garageapp-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    plan: free
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
+      - key: ConnectionStrings__DefaultConnection
+        sync: false   # set manually in the Render dashboard - paste your Neon connection string here, never commit it
+      - key: Jwt__Key
+        sync: false   # set manually - generate a long random secret, don't reuse the dev one
+      - key: Jwt__Issuer
+        value: GarageApp.Api
+      - key: Jwt__Audience
+        value: GarageApp.Client
+      - key: ClientUrl
+        value: https://garageapp.vercel.app   # update after your Vercel deployment gets its real URL
